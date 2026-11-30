@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thermal Master P3 (0x3474:0x45A2) and P1 (0x3474:0x45C2) -->
+    <usb-device vendor-id="13428" product-id="17826" />
+    <usb-device vendor-id="13428" product-id="17858" />
+</resources>
