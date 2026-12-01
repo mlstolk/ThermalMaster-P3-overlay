@@ -27,8 +27,10 @@ niet nodig.
   - een 16-bit PGM met de ruwe sensorwaarden in 1/64 K, ook in `Download/P3Overlay`.
 
 ## Installeren
-1. Download `P3Overlay.apk` bij de laatste geslaagde build onder **Actions → Build APK →
-   Artifacts**.
+1. Open op je telefoon
+   https://github.com/mlstolk/ThermalMaster-P3-overlay/releases/download/latest/P3Overlay.apk
+   (altijd de nieuwste build). Elke build staat ook onder **Actions → Build APK → Artifacts**,
+   maar die zijn alleen te downloaden als je bent ingelogd.
 2. Zet op je telefoon "installeren uit onbekende bronnen" aan voor je browser of bestandsbeheer,
    en open de APK.
 3. Steek de P3 in de telefoon. Android vraagt of P3 Overlay mag openen; kies **altijd**.
